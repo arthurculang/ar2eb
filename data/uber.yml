@@ -2,29 +2,29 @@ ticker: UBER
 company: Uber Technologies
 exchange: NYSE
 dcf_type: mature_company
-date: '2026-11-22'
-spot: 63.47
+date: '2026-12-22'
+spot: 60.42
 market:
-  market_cap_billion: 129.19
+  market_cap_billion: 122.98
   shares_outstanding_million: 2036.0
   cash_billion: 2.7
   net_debt_billion: 0.0
   extras:
   - ~$2.7B net cash; ~2.04B shares; $20B buyback authorization (2025)
-  - Revenue $52B / gross bookings $193.5B FY25 (+19% GB); $9.76B FCF (+40% YoY), ~13x EV/FCF
-  - Down ~35% from highs on AV fear; ads >$2B run-rate, Uber One ~50M members
+  - Revenue $52B / gross bookings $193.5B FY25 (+19% GB); $9.76B FCF (+40% YoY), ~12x EV/FCF
+  - Down ~38% from highs on AV fear; ads >$2B run-rate, Uber One ~50M members
 taxonomy:
   watchlist: fcf-megacap
   tier: High
   themes:
   - travel-mobility-services
   primary_theme: travel-mobility-services
-central_question: Is Uber a dominant FCF-inflecting mobility/delivery network at ~13x EV/FCF — or does autonomy commoditize
+central_question: Is Uber a dominant FCF-inflecting mobility/delivery network at ~12x EV/FCF — or does autonomy commoditize
   its driver-marketplace and erode the network toll?
-thesis: 'Uber trades at ~$129B (≈$63/sh, down ~35% on AV fear) — ~13x EV/FCF on $9.76B FCF (growing 40%+), $193.5B gross bookings
+thesis: 'Uber trades at ~$123B (≈$60/sh, down ~38% on AV fear) — ~12x EV/FCF on $9.76B FCF (growing 40%+), $193.5B gross bookings
   (+19%), net cash and a $20B buyback. The mature DCF asks whether the two-sided network + advertising (>$2B run-rate) + delivery-margin
-  ramp compound, or whether Waymo/Tesla bypass the marketplace. The finding: at 13x FCF for a network compounding GB ~mid-teens
-  with expanding margins, the modal case implies meaningful undervaluation — but a genuine AV-disruption ultra-bear is -37%, so the sign is a bet on Uber remaining the AV demand-aggregator.'
+  ramp compound, or whether Waymo/Tesla bypass the marketplace. The finding: at 12x FCF for a network compounding GB ~mid-teens
+  with expanding margins, the modal case implies meaningful undervaluation — but a genuine AV-disruption ultra-bear is -34%, so the sign is a bet on Uber remaining the AV demand-aggregator.'
 chart_reference:
   history_years:
   - 2021
@@ -82,7 +82,7 @@ scenarios:
     narrative:
     - Waymo/Tesla scale direct-to-consumer robotaxi fleets that don't need Uber's demand layer, and driver reclassification
       raises the labor-cost base. Gross bookings stall and the take-rate toll compresses.
-    - DCF ~$40 (-37%) — the network's value collapses if it's disintermediated from the supply side.
+    - DCF ~$40 (-34%) — the network's value collapses if it's disintermediated from the supply side.
     probability_rationale: 'The autonomy paradox bear: Uber''s biggest hedge (platform for all AVs) is its biggest vulnerability
       if a winning fleet goes direct. 15% weight on real disruption.'
     dcf_metrics:
@@ -155,7 +155,7 @@ scenarios:
     narrative:
     - AV uncertainty and competition slow GB to mid-single digits and cap margin expansion; Uber stays profitable but the
       network thesis is contested.
-    - DCF $75 (+18%) — mildly cheap; the FCF defends the floor while the AV question hangs over the multiple.
+    - DCF $75 (+24%) — mildly cheap; the FCF defends the floor while the AV question hangs over the multiple.
     probability_rationale: AV pressure + regulation + competition decelerate the network without breaking it. 27% weight as
       the 'contested but intact' path.
     dcf_metrics:
@@ -228,7 +228,7 @@ scenarios:
     narrative:
     - 'The modal path: Uber remains the demand aggregator for AV fleets, advertising scales past $3B, delivery margins converge
       toward mobility''s, and GB compounds low-double-digits at a rising FCF margin.'
-    - DCF ~$110 (+73%). At 13x FCF the market over-discounts the AV threat relative to the network's durability and the FCF
+    - DCF ~$110 (+81%). At 12x FCF the market over-discounts the AV threat relative to the network's durability and the FCF
       ramp.
     probability_rationale: Uber stays the AV demand layer (Waymo productivity data supports it) and ads/delivery margins compound.
       33% as the central outcome.
@@ -302,7 +302,7 @@ scenarios:
     narrative:
     - The network power holds, AV partnerships prove accretive (cheaper rides expand the TAM), advertising + Uber One drive
       a software-like margin mix, and GB compounds mid-teens.
-    - DCF ~$155 (+144%) — the FCF machine re-rates as the AV fear proves overblown.
+    - DCF ~$155 (+156%) — the FCF machine re-rates as the AV fear proves overblown.
     probability_rationale: AV becomes a tailwind (Uber as the aggregator for cheaper AV rides) + ads scale. ~18%; the productivity
       data hints at it.
     dcf_metrics:
@@ -375,7 +375,7 @@ scenarios:
     narrative:
     - Uber becomes the indispensable demand/marketplace layer for the entire AV ecosystem plus a >$10B advertising platform,
       compounding GB high-teens at peak margins.
-    - DCF ~$202 (+218%) — the platform-for-all-autonomy outcome; ~7% probability.
+    - DCF ~$202 (+234%) — the platform-for-all-autonomy outcome; ~7% probability.
     probability_rationale: Uber is the demand layer every AV fleet needs + a major ad platform. ~7%, the asymmetric upside
       the AV-discounted entry is buying.
     dcf_metrics:
@@ -441,57 +441,58 @@ scenarios:
       - 18.0
 historical_prices:
   ipo_marker: IPO May '19
-  x_min: -7.67
-  points:   # Yahoo month-end closes (quarter-ends + last 3 months); x = years before the 2026-11-22 as-of
-  - [-7.47, 40.41]   # 2019-05-31
-  - [-7.40, 46.38]   # 2019-06-28
-  - [-7.14, 30.47]   # 2019-09-30
-  - [-6.89, 29.74]   # 2019-12-31
-  - [-6.64, 27.92]   # 2020-03-31
-  - [-6.39, 31.08]   # 2020-06-30
-  - [-6.14, 36.48]   # 2020-09-30
-  - [-5.88, 51.00]   # 2020-12-31
-  - [-5.64, 54.51]   # 2021-03-31
-  - [-5.39, 50.12]   # 2021-06-30
-  - [-5.14, 44.80]   # 2021-09-30
-  - [-4.89, 41.93]   # 2021-12-31
-  - [-4.64, 35.68]   # 2022-03-31
-  - [-4.39, 20.46]   # 2022-06-30
-  - [-4.14, 26.50]   # 2022-09-30
-  - [-3.89, 24.73]   # 2022-12-30
-  - [-3.64, 31.70]   # 2023-03-31
-  - [-3.39, 43.17]   # 2023-06-30
-  - [-3.14, 45.99]   # 2023-09-29
-  - [-2.89, 61.57]   # 2023-12-29
-  - [-2.65, 76.99]   # 2024-03-28
-  - [-2.39, 72.68]   # 2024-06-28
-  - [-2.14, 75.16]   # 2024-09-30
-  - [-1.88, 60.32]   # 2024-12-31
-  - [-1.64, 72.86]   # 2025-03-31
-  - [-1.39, 93.30]   # 2025-06-30
-  - [-1.14, 97.97]   # 2025-09-30
-  - [-0.89, 81.71]   # 2025-12-31
-  - [-0.64, 71.93]   # 2026-03-31
-  - [-0.39, 72.16]   # 2026-06-30
-  - [-0.31, 70.36]   # 2026-07-31
-  - [-0.22, 75.65]   # 2026-08-31
-  - [-0.16, 70.84]   # 2026-09-22 spot (prior as-of, reprice.py)
-  - [-0.08, 67.62]   # 2026-10-22 spot (prior as-of, reprice.py)
+  x_min: -7.75
+  points:   # Yahoo month-end closes (quarter-ends + last 3 months); x = years before the 2026-12-22 as-of
+  - [-7.55, 40.41]   # 2019-05-31
+  - [-7.48, 46.38]   # 2019-06-28
+  - [-7.22, 30.47]   # 2019-09-30
+  - [-6.97, 29.74]   # 2019-12-31
+  - [-6.72, 27.92]   # 2020-03-31
+  - [-6.47, 31.08]   # 2020-06-30
+  - [-6.22, 36.48]   # 2020-09-30
+  - [-5.96, 51.00]   # 2020-12-31
+  - [-5.72, 54.51]   # 2021-03-31
+  - [-5.47, 50.12]   # 2021-06-30
+  - [-5.22, 44.80]   # 2021-09-30
+  - [-4.97, 41.93]   # 2021-12-31
+  - [-4.72, 35.68]   # 2022-03-31
+  - [-4.47, 20.46]   # 2022-06-30
+  - [-4.22, 26.50]   # 2022-09-30
+  - [-3.97, 24.73]   # 2022-12-30
+  - [-3.72, 31.70]   # 2023-03-31
+  - [-3.47, 43.17]   # 2023-06-30
+  - [-3.22, 45.99]   # 2023-09-29
+  - [-2.97, 61.57]   # 2023-12-29
+  - [-2.73, 76.99]   # 2024-03-28
+  - [-2.47, 72.68]   # 2024-06-28
+  - [-2.22, 75.16]   # 2024-09-30
+  - [-1.96, 60.32]   # 2024-12-31
+  - [-1.72, 72.86]   # 2025-03-31
+  - [-1.47, 93.30]   # 2025-06-30
+  - [-1.22, 97.97]   # 2025-09-30
+  - [-0.97, 81.71]   # 2025-12-31
+  - [-0.72, 71.93]   # 2026-03-31
+  - [-0.47, 72.16]   # 2026-06-30
+  - [-0.39, 70.36]   # 2026-07-31
+  - [-0.30, 75.65]   # 2026-08-31
+  - [-0.24, 70.84]   # 2026-09-22 spot (prior as-of, reprice.py)
+  - [-0.16, 67.62]   # 2026-10-22 spot (prior as-of, reprice.py)
+  - [-0.08, 63.47]   # 2026-11-22 spot (prior as-of, reprice.py)
 weighting_rationale:
 - label: Ultra Bear 15%
-  body: AV bypasses marketplace; ~$40 (-37%).
+  body: AV bypasses marketplace; ~$40 (-34%).
 - label: Bear 27%
-  body: AV pressure; decel; $75 (+18%).
+  body: AV pressure; decel; $75 (+24%).
 - label: Base 33%
-  body: Stays AV aggregator; ads + delivery; ~$110 (+73%).
+  body: Stays AV aggregator; ads + delivery; ~$110 (+81%).
 - label: Bull 18%
-  body: Network holds; AV accretive; ~$155 (+144%).
+  body: Network holds; AV accretive; ~$155 (+156%).
 - label: Ultra Bull 7%
-  body: The AV demand layer; ~$202 (+218%).
+  body: The AV demand layer; ~$202 (+234%).
 appendix:
   pushback:
-  - label: ~13x EV/FCF on $9.76B FCF growing 40%+.
-    body: A dominant two-sided network priced at a mid-teens FCF multiple while FCF is still inflecting steeply — the AV fear
+  - label: ~12x EV/FCF on $9.76B FCF growing 40%+.
+    body: A dominant two-sided network priced at a low-teens FCF multiple while FCF is still inflecting steeply — the AV fear
       is doing the discounting.
   - label: Advertising is the hidden high-margin lever.
     body: '>$2B run-rate, +50%, near-100% incremental margin — the single biggest take-rate/margin-expansion driver, embedded
@@ -591,16 +592,20 @@ competitive:
     falsifier: DoorDash extends its delivery lead or Lyft regains rides share, compressing take rate.
   takeaway: 'Uber''s network economies + scale are genuinely dominant — the deepest two-sided marketplace, now throwing off
     ~$10B FCF with advertising and delivery margins still ramping. The entire terminal-value debate is the autonomy paradox:
-    the network power is durable only if Uber remains the demand aggregator for AV fleets. At ~13x EV/FCF the market is pricing
-    meaningful AV-disruption risk; the sign of the memo hinges on whether autonomy commoditizes the driver-supply side (ultra-bear -37%) or Uber tolls the cheaper AV rides (base +73%).'
+    the network power is durable only if Uber remains the demand aggregator for AV fleets. At ~12x EV/FCF the market is pricing
+    meaningful AV-disruption risk; the sign of the memo hinges on whether autonomy commoditizes the driver-supply side (ultra-bear -34%) or Uber tolls the cheaper AV rides (base +81%).'
 stamp:
-  footer_version: "008"
-  footer_timestamp: "2026-11-22_14-07"
+  footer_version: "009"
+  footer_timestamp: "2026-12-22_14-12"
   canonical_jsx: public/memo_pdf.jsx
-  pdf_version: "008"
-  pdf_timestamp: "2026-11-22_14-07"
+  pdf_version: "009"
+  pdf_timestamp: "2026-12-22_14-12"
 
   prior_versions:
+  - version: "008"
+    timestamp: "2026-11-22_14-07"
+    asOfDate: "2026-11-22"
+    spotPrice: 63.47
   - version: "007"
     timestamp: "2026-10-22_13-24"
     asOfDate: "2026-10-22"

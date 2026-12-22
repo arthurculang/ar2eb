@@ -2,30 +2,30 @@ ticker: RDDT
 company: Reddit, Inc.
 exchange: NYSE
 dcf_type: mature_company
-date: '2026-11-22'
-spot: 85.33
+date: '2026-12-22'
+spot: 113.44
 market:
-  market_cap_billion: 15.90
+  market_cap_billion: 21.14
   shares_outstanding_million: 186.4
   cash_billion: 0.954
   net_debt_billion: 0.0
   extras:
   - Net cash +$954M ($954M cash, no debt); ~186.4M shares, but ~12%-of-revenue SBC keeps diluting the count
   - Revenue $2.20B FY25 (+62%); GAAP op margin turned positive to ~20%; FCF ~$0.70B headline (~32%), but ~half is SBC
-  - ~$85, down ~63% YTD; hit ~$300 in 2025, now ~-72% — extremely volatile post-IPO
+  - ~$113, down ~51% YTD; hit ~$300 in 2025, now ~-62% — very volatile post-IPO
 taxonomy:
   watchlist: fun-speculative
   tier: Med
   themes:
   - platform-marketplace-tech
   primary_theme: platform-marketplace-tech
-central_question: Does Reddit's under-monetized ad engine plus a scarce AI-training corpus outgrow its ~23x FCF price, or
+central_question: Does Reddit's under-monetized ad engine plus a scarce AI-training corpus outgrow its ~30x FCF price, or
   does Google/AI-search erode the traffic it rests on?
-thesis: 'Reddit trades at ~$15.9B (~$85, down ~63% YTD) — ~23x headline FCF on $2.20B revenue growing ~62% at ~91% gross
+thesis: 'Reddit trades at ~$21.1B (~$113, ~-51% YTD) — ~30x headline FCF on $2.20B revenue growing ~62% at ~91% gross
   margin, net cash, GAAP-profitable. The bull is a deeply under-monetized ad engine (ARPU far below Meta) plus high-margin
   data-licensing/AI deals (Google, OpenAI); the bear is existential — ~40-50% of traffic comes from Google, and AI-search
   answer-boxes can disintermediate that discovery (a Q4-2025 change already dented growth). On ex-SBC owner FCF, the modal
-  case lands ~+46%: priced below the base.'
+  case lands ~+10%: priced below the base.'
 chart_reference:
   history_years:
   - 2021
@@ -84,7 +84,7 @@ scenarios:
     - 'The existential bear lands: AI-search answer-boxes cannibalize the ~40-50% of traffic that arrives via Google, sessions
       and ad inventory shrink together, and growth collapses to ~10% then ~5%. Reddit Answers and data-licensing can''t backfill
       a structurally smaller front door, and a once-rich growth story de-rates hard to a low-teens FCF multiple.'
-    - Ex-SBC FCF margin holds ~18-24% but on a shrinking base; DCF ~$41 (-52%). When the source of discovery is disintermediated,
+    - Ex-SBC FCF margin holds ~18-24% but on a shrinking base; DCF ~$41 (-64%). When the source of discovery is disintermediated,
       a 91%-gross-margin model still re-rates to a fraction of a price that assumed durable traffic.
     probability_rationale: The Q4-2025 Google-algorithm change already dented user growth and dropped the stock ~15%; AI-answer
       cannibalization is the live, asymmetric tail. 16% weight on the traffic dependency turning structural.
@@ -159,7 +159,7 @@ scenarios:
     - 'Growth fades faster than the bulls hope: user adds keep decelerating off +17%, Google referral softens (not collapses),
       and ad ARPU gains slow as the inventory stops compounding. Revenue still grows but ~25% then into the teens, and the
       scarcity premium on the data-licensing corpus gets competed down.'
-    - DCF ~$70 (-18%) — a decelerating, traffic-dependent platform at a mid-teens FCF multiple is worth under today's
+    - DCF ~$70 (-38%) — a decelerating, traffic-dependent platform at a mid-teens FCF multiple is worth under today's
       price. The market's high-growth premium is unwarranted if the front door is even slowly narrowing.
     probability_rationale: Deceleration plus Google-algorithm sensitivity is the plausible 'grows but the engine cools' path;
       SBC dilution and ad-cyclicality compound it. 27% as the realistic soft outcome.
@@ -234,7 +234,7 @@ scenarios:
     - 'The modal path: Google referral holds, the under-monetized ad engine keeps lifting ARPU toward peers, international
       scales, and data-licensing/AI-training deals (Google ~$60M/yr, OpenAI ~$70M/yr) compound as a high-margin offset. Revenue
       compounds ~40% then normalizes toward ~10%, ex-SBC FCF margin grinds to ~30%.'
-    - DCF ~$125 (+46%) — with the ad engine working and traffic intact, an ~18x terminal FCF multiple on the honest ex-SBC
+    - DCF ~$125 (+10%) — with the ad engine working and traffic intact, an ~18x terminal FCF multiple on the honest ex-SBC
       cash leaves the modal case above spot. The price embeds less than the base.
     probability_rationale: Requires traffic to hold and monetization to keep climbing — credible given +44% ARPU and the licensing
       optionality, yet not priced in. 32% as the central, positive outcome.
@@ -309,7 +309,7 @@ scenarios:
     - 'The ad engine and the corpus both compound: ARPU closes more of the gap to Meta, international monetization inflects,
       and the scarce human-generated corpus becomes a recurring high-margin AI-training annuity as more labs license it. Revenue
       compounds ~55% then sustains mid-teens, ex-SBC FCF margin reaches ~33%.'
-    - DCF $215 (+151%) — if monetization and data-licensing both inflect while traffic holds, the de-rated entry re-rates
+    - DCF $215 (+89%) — if monetization and data-licensing both inflect while traffic holds, the de-rated entry re-rates
       with the fundamentals; this is the core of the bull and clears spot comfortably.
     probability_rationale: Under-monetization vs peers leaves real ARPU runway, and the licensing deals show the corpus has
       scarce, payable value. ~17% weight on both engines firing.
@@ -384,7 +384,7 @@ scenarios:
     - 'The full second act: Reddit becomes the default monetized discussion graph, ad ARPU rivals the majors, and the human-generated
       corpus turns into a durable, escalating AI-training annuity across the major labs — a high-margin stream that grows
       with AI demand rather than being cannibalized by it. Revenue compounds ~70% early, ex-SBC FCF margin reaches ~36%.'
-    - DCF ~$343 (+303%) — both Powers fully monetize and the multiple re-rates to a scarce-platform premium; ~8% probability,
+    - DCF ~$343 (+203%) — both Powers fully monetize and the multiple re-rates to a scarce-platform premium; ~8% probability,
       the asymmetric upside the volatile entry is buying.
     probability_rationale: Everything works — monetization AND the corpus annuity AND a multiple re-rate, with AI demand making
       the data more valuable, not less. ~8%, the long-duration tail.
@@ -451,37 +451,38 @@ scenarios:
       - 24.0
 historical_prices:
   ipo_marker: IPO Mar '24
-  x_min: -2.77
-  points:   # Yahoo month-end closes (quarter-ends + last 3 months); x = years before the 2026-11-22 as-of
-  - [-2.65, 49.32]   # 2024-03-28
-  - [-2.39, 63.89]   # 2024-06-28
-  - [-2.14, 65.92]   # 2024-09-30
-  - [-1.88, 163.44]   # 2024-12-31
-  - [-1.64, 104.90]   # 2025-03-31
-  - [-1.39, 150.57]   # 2025-06-30
-  - [-1.14, 229.99]   # 2025-09-30
-  - [-0.89, 229.87]   # 2025-12-31
-  - [-0.64, 134.65]   # 2026-03-31
-  - [-0.39, 173.58]   # 2026-06-30
-  - [-0.31, 140.67]   # 2026-07-31
-  - [-0.22, 147.81]   # 2026-08-31
-  - [-0.16, 158.73]   # 2026-09-22 spot (prior as-of, reprice.py)
-  - [-0.08, 153.28]   # 2026-10-22 spot (prior as-of, reprice.py)
+  x_min: -2.85
+  points:   # Yahoo month-end closes (quarter-ends + last 3 months); x = years before the 2026-12-22 as-of
+  - [-2.73, 49.32]   # 2024-03-28
+  - [-2.47, 63.89]   # 2024-06-28
+  - [-2.22, 65.92]   # 2024-09-30
+  - [-1.96, 163.44]   # 2024-12-31
+  - [-1.72, 104.90]   # 2025-03-31
+  - [-1.47, 150.57]   # 2025-06-30
+  - [-1.22, 229.99]   # 2025-09-30
+  - [-0.97, 229.87]   # 2025-12-31
+  - [-0.72, 134.65]   # 2026-03-31
+  - [-0.47, 173.58]   # 2026-06-30
+  - [-0.39, 140.67]   # 2026-07-31
+  - [-0.30, 147.81]   # 2026-08-31
+  - [-0.24, 158.73]   # 2026-09-22 spot (prior as-of, reprice.py)
+  - [-0.16, 153.28]   # 2026-10-22 spot (prior as-of, reprice.py)
+  - [-0.08, 85.33]   # 2026-11-22 spot (prior as-of, reprice.py)
 weighting_rationale:
 - label: Ultra Bear 16%
-  body: Google/AI-search erodes traffic; the model de-rates; ~$41 (-52%).
+  body: Google/AI-search erodes traffic; the model de-rates; ~$41 (-64%).
 - label: Bear 27%
-  body: Growth decelerates under AI-search pressure; ~$70 (-18%).
+  body: Growth decelerates under AI-search pressure; ~$70 (-38%).
 - label: Base 32%
-  body: Ad engine compounds, traffic holds, not priced in; ~$125 (+46%).
+  body: Ad engine compounds, traffic holds, not priced in; ~$125 (+10%).
 - label: Bull 17%
-  body: Monetization plus data-licensing inflect; $215 (+151%).
+  body: Monetization plus data-licensing inflect; $215 (+89%).
 - label: Ultra Bull 8%
-  body: Platform plus AI-corpus annuity compound; ~$343 (+303%).
+  body: Platform plus AI-corpus annuity compound; ~$343 (+203%).
 appendix:
   pushback:
   - label: ~91% gross margin and +62% growth is rare — why does the base clear spot?
-    body: Quality isn't the issue; traffic is. At ~23x headline FCF strong execution lands the base at ~+46% — the market
+    body: Quality isn't the issue; traffic is. At ~30x headline FCF strong execution lands the base at ~+10% — the market
       fears traffic risk.
   - label: Headline FCF overstates the cash.
     body: FCF was ~$0.70B (~32% of revenue) but SBC runs ~$300M+/yr; ex-SBC owner FCF is ~a quarter lower and dilutes — the
@@ -602,7 +603,7 @@ competitive:
     mostly through Google: ~40-50% of traffic is referral, so AI-search answer-boxes can disintermediate the front door even
     as the data itself gets more valuable (the Q4-2025 algorithm change already dented user growth). Durability is medium,
     not high — the graph compounds but its discovery layer is rented from a counterparty that is also a competitor. That squares
-    with the DCF: a 91%-gross-margin, +62%-growth franchise priced at ~23x FCF lands the modal case at ~+46%, because the
+    with the DCF: a 91%-gross-margin, +62%-growth franchise priced at ~30x FCF lands the modal case at ~+10%, because the
     price discounts an existential, observable traffic risk more heavily than
     the distribution does.'
 pocd:
@@ -644,13 +645,17 @@ pocd:
   context_ref: The 7 Powers analysis (Power Audit)
   deal: Open-market common — entry price weighed against the probability-weighted fair value + position sizing.
 stamp:
-  footer_version: "008"
-  footer_timestamp: "2026-11-22_14-07"
+  footer_version: "009"
+  footer_timestamp: "2026-12-22_14-12"
   canonical_jsx: public/memo_pdf.jsx
-  pdf_version: "008"
-  pdf_timestamp: "2026-11-22_14-07"
+  pdf_version: "009"
+  pdf_timestamp: "2026-12-22_14-12"
 
   prior_versions:
+  - version: "008"
+    timestamp: "2026-11-22_14-07"
+    asOfDate: "2026-11-22"
+    spotPrice: 85.33
   - version: "007"
     timestamp: "2026-10-22_13-24"
     asOfDate: "2026-10-22"
