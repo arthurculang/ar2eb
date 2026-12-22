@@ -2,10 +2,10 @@ ticker: COIN
 company: Coinbase Global
 exchange: NASDAQ
 dcf_type: mature_company_sotp
-date: '2026-11-22'
-spot: 101.97
+date: '2026-12-22'
+spot: 96.83
 market:
-  market_cap_billion: 26.86
+  market_cap_billion: 25.51
   shares_outstanding_million: 263.4
   cash_billion: 8.6
   net_debt_billion: 6.0
@@ -21,10 +21,10 @@ taxonomy:
   primary_theme: digital-assets-fintech-rails
 central_question: Is Coinbase the durable monopoly rail layer for crypto — a record $20B of Coinbase-held USDC, the Deribit
   derivatives platform, a regulator that surrendered — or a cycle stock that has now printed three straight quarterly losses?
-thesis: 'Coinbase trades at $102 (~$27B) after a cyclical 2026: Q2 revenue $1.22B (−18.5% YoY) and a $360M GAAP loss, the
+thesis: 'Coinbase trades at $97 (~$26B) after a cyclical 2026: Q2 revenue $1.22B (−18.5% YoY) and a $360M GAAP loss, the
   third straight, as BTC fell from above $120K to a $58K low before recovering to ~$87K. The structural case firmed in the
   same quarter: a record 10.3% volume share, a record $20B of USDC in Coinbase products, and the Circle revenue share renewed
-  into 2029. Stock comp was 11.7% of FY25 revenue; net of it, enterprise value is ~14× FY25 free cash flow (~10× before it). On that basis the stock is cheap: the most likely case sits ~59% above the price and 30% of the probability
+  into 2029. Stock comp was 11.7% of FY25 revenue; net of it, enterprise value is ~13× FY25 free cash flow (~9× before it). On that basis the stock is cheap: the most likely case sits ~68% above the price and 30% of the probability
   below it, with most of the value in the upside tails.'
 chart_reference:
   history_years:
@@ -458,34 +458,35 @@ scenarios:
       - 38.0
 historical_prices:   # Yahoo daily closes; x = years before the 2026-09-21 spot close
   ipo_marker: Direct Listing Apr '21 @ $381
-  x_min: -5.66
-  points:   # Yahoo month-end closes (quarter-ends + last 3 months); x = years before the 2026-11-22 as-of
-  - [-5.56, 297.64]   # 2021-04-30
-  - [-5.39, 253.30]   # 2021-06-30
-  - [-5.14, 227.48]   # 2021-09-30
-  - [-4.89, 252.37]   # 2021-12-31
-  - [-4.64, 189.86]   # 2022-03-31
-  - [-4.39, 47.02]   # 2022-06-30
-  - [-4.14, 64.49]   # 2022-09-30
-  - [-3.89, 35.39]   # 2022-12-30
-  - [-3.64, 67.57]   # 2023-03-31
-  - [-3.39, 71.55]   # 2023-06-30
-  - [-3.14, 75.08]   # 2023-09-29
-  - [-2.89, 173.92]   # 2023-12-29
-  - [-2.65, 265.12]   # 2024-03-28
-  - [-2.39, 222.23]   # 2024-06-28
-  - [-2.14, 178.17]   # 2024-09-30
-  - [-1.88, 248.30]   # 2024-12-31
-  - [-1.64, 172.23]   # 2025-03-31
-  - [-1.39, 350.49]   # 2025-06-30
-  - [-1.14, 337.49]   # 2025-09-30
-  - [-0.89, 226.14]   # 2025-12-31
-  - [-0.64, 174.61]   # 2026-03-31
-  - [-0.39, 146.19]   # 2026-06-30
-  - [-0.31, 146.26]   # 2026-07-31
-  - [-0.22, 188.12]   # 2026-08-31
-  - [-0.16, 201.05]   # 2026-09-22 spot (prior as-of, reprice.py)
-  - [-0.08, 177.08]   # 2026-10-22 spot (prior as-of, reprice.py)
+  x_min: -5.74
+  points:   # Yahoo month-end closes (quarter-ends + last 3 months); x = years before the 2026-12-22 as-of
+  - [-5.64, 297.64]   # 2021-04-30
+  - [-5.47, 253.30]   # 2021-06-30
+  - [-5.22, 227.48]   # 2021-09-30
+  - [-4.97, 252.37]   # 2021-12-31
+  - [-4.72, 189.86]   # 2022-03-31
+  - [-4.47, 47.02]   # 2022-06-30
+  - [-4.22, 64.49]   # 2022-09-30
+  - [-3.97, 35.39]   # 2022-12-30
+  - [-3.72, 67.57]   # 2023-03-31
+  - [-3.47, 71.55]   # 2023-06-30
+  - [-3.22, 75.08]   # 2023-09-29
+  - [-2.97, 173.92]   # 2023-12-29
+  - [-2.73, 265.12]   # 2024-03-28
+  - [-2.47, 222.23]   # 2024-06-28
+  - [-2.22, 178.17]   # 2024-09-30
+  - [-1.96, 248.30]   # 2024-12-31
+  - [-1.72, 172.23]   # 2025-03-31
+  - [-1.47, 350.49]   # 2025-06-30
+  - [-1.22, 337.49]   # 2025-09-30
+  - [-0.97, 226.14]   # 2025-12-31
+  - [-0.72, 174.61]   # 2026-03-31
+  - [-0.47, 146.19]   # 2026-06-30
+  - [-0.39, 146.26]   # 2026-07-31
+  - [-0.30, 188.12]   # 2026-08-31
+  - [-0.24, 201.05]   # 2026-09-22 spot (prior as-of, reprice.py)
+  - [-0.16, 177.08]   # 2026-10-22 spot (prior as-of, reprice.py)
+  - [-0.08, 101.97]   # 2026-11-22 spot (prior as-of, reprice.py)
 weighting_rationale:
 - label: Ultra Bear 8%
   body: Crypto winter + take-rate compression + GENIUS hostility compound; FCF after stock comp turns negative.
@@ -519,7 +520,7 @@ appendix:
     body: '>1M paid subs at $30/mo + premium tiers. Engagement floor regardless of BTC price. Higher trading volume + revenue
       per user vs free tier.'
   - label: The base assumes no re-rating.
-    body: 'It exits at 15× FCF after stock comp vs ~14× today, yet the base sits ~59% above the $102 price.'
+    body: 'It exits at 15× FCF after stock comp vs ~13× today, yet the base sits ~68% above the $97 price.'
   triggers:
   - label: Bear validation
     body: BTC < $60K sustained > 2 quarters  ·  transaction rev < $700M/qtr  ·  take-rate below 10 bps  ·  Coinbase-held USDC < $15B  ·  Hyperliquid-style
@@ -550,13 +551,17 @@ glossary:
   definition: CRCL shares received in the 2023 Centre dissolution; part sold Q1 2026. The remainder (≤~8.4M shares) is worth
     ≤~$0.8B at ~$92 (Sep 2026). Marked as a strategic investment.
 stamp:
-  footer_version: "010"
-  footer_timestamp: "2026-11-22_14-07"
+  footer_version: "011"
+  footer_timestamp: "2026-12-22_14-12"
   canonical_jsx: public/memo_pdf.jsx
-  pdf_version: "010"
-  pdf_timestamp: "2026-11-22_14-07"
+  pdf_version: "011"
+  pdf_timestamp: "2026-12-22_14-12"
 
   prior_versions:
+  - version: "010"
+    timestamp: "2026-11-22_14-07"
+    asOfDate: "2026-11-22"
+    spotPrice: 101.97
   - version: "009"
     timestamp: "2026-10-22_13-24"
     asOfDate: "2026-10-22"

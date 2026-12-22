@@ -2,10 +2,10 @@ ticker: SERV
 company: Serve Robotics
 exchange: NASDAQ
 dcf_type: young_company
-date: '2026-11-22'
-spot: 2.04
+date: '2026-12-22'
+spot: 2.33
 market:
-  market_cap_billion: 0.157
+  market_cap_billion: 0.179
   shares_outstanding_million: 77.0
   cash_billion: 0.197
   net_debt_billion: 0.0
@@ -22,11 +22,11 @@ taxonomy:
 central_question: With a fleet of ~2,000 robots already built but fewer than half daily-active, is SERV a cheap option on
   utilization inflecting to profitable unit economics, or a dilutive grind where the modal case loses money?
 thesis: 'Serve Robotics runs autonomous sidewalk delivery robots, spun out of Uber/Postmates and Nvidia-backed. It trades
-  at $2.04 ($157M cap), down ~80% YTD, on FY25 revenue of just $2.7M against a ~$41M/quarter burn — a pre-scale company
+  at $2.33 ($179M cap), down ~78% YTD, on FY25 revenue of just $2.7M against a ~$41M/quarter burn — a pre-scale company
   with ~$197M of liquidity and ~1.2 years of runway. The build is done: ~2,050 robots sit across 44 cities, but only ~812
   are daily-active — the question is utilization, not fleet size. Uber Eats (up-to-2,000-robot deal) and DoorDash demand
   exists to fill it, though no longer exclusively — Uber Eats now also routes to a rival fleet in Miami. The DCF weighted
-  fair value is $6.77, +232% above spot — but the base case sits at the price, so the answer rides the right tail,
+  fair value is $6.77, +191% vs spot — but the base case sits below the price, so the answer rides the right tail,
   paid for with relentless dilution.'
 chart_reference:
   tam_billion: 50
@@ -50,7 +50,7 @@ page3_chart_config:
   fleet_reference: null
   valn_anchor_y: 2
   valn_anchor_text: Mature logistics P/S ~1-3x
-  valn_caption: At ~87x sales on a pre-scale fleet, the price is utilization optionality, not fundamentals.
+  valn_caption: At ~99x sales on a pre-scale fleet, the price is utilization optionality, not fundamentals.
   tam_title: $50B last-mile delivery automation — SERV share
   tam_legend:
   - SERV
@@ -366,7 +366,7 @@ scenarios:
       $0.70B by FY35 at a 15% operating margin as the network earns operating leverage on hardware that is already in the
       ground.
     - Growth still outpaces internal funding, so the company raises through the decade and shares drift toward ~146M. The
-      DCF is $2.32 and the expected value $2.03 — both near spot. The base outcome validates the operating model yet
+      DCF is $2.32 and the expected value $2.03 — at or below spot. The base validates the operating model yet
       leaves the equity worth about today's price, because the dilution caps the per-share value.
     probability_rationale: A 35% p_fail assumes the operating model works within the decade — supported by the demonstrated
       +578% revenue growth and the shift to utilization metrics — but still a coin-flip-plus that profitable unit economics
@@ -512,7 +512,7 @@ scenarios:
       and Nvidia compute stack drives hardware cost down, and the Uber Eats and DoorDash channels compound volume. Revenue
       reaches about $1.50B by FY35 at a 20% operating margin as operating leverage on the built network finally shows.
     - Internal cash funds more of the growth, so dilution eases and shares settle near ~118M. The DCF is $16.89 and the expected
-      value $14.58 — about seven times spot. This is the first scenario where the value of the network
+      value $14.58 — about six times spot. This is the first scenario where the value of the network
       clearly exceeds the price paid plus the dilution to get there.
     probability_rationale: A 15% p_fail. Requires utilized-fleet unit economics to turn durably profitable and the deployment
       to broaden regionally — anchored to the FY26 utilization and cost-per-delivery targets, which would be the first hard
@@ -658,7 +658,7 @@ scenarios:
       robotics layer for the food and goods platforms. Revenue reaches about $2.80B by FY35 at a 24% operating margin as network
       density and a first-mover fleet originate genuine scale economies.
     - Self-funding largely replaces dilution and shares settle near ~100M. The DCF is $71.44 and the expected value $65.84
-      — over thirty times spot. This tail is where the bulk of the weighted value lives, and it depends on the fleet cornering
+      — nearly thirty times spot. This tail is where the bulk of the weighted value lives, and depends on the fleet cornering
       last-mile delivery before rivals or the platforms' own autonomy close in.
     probability_rationale: A 5% read, trimmed from 8% in Jul 2026. The tail assumes the first-mover fleet plus Uber/DoorDash
       demand harden into a winner-take-most scale-economies Power later entrants cannot match — a gate that now has dated
@@ -796,22 +796,23 @@ scenarios:
       tam_competitor_share: 25.0
 historical_prices:
   ipo_marker: Uplisted '24
-  x_min: -3.03
-  points:   # Yahoo month-end closes (quarter-ends + last 3 months); x = years before the 2026-11-22 as-of
-  - [-2.65, 5.15]   # 2024-03-28
-  - [-2.39, 1.95]   # 2024-06-28
-  - [-2.14, 7.95]   # 2024-09-30
-  - [-1.88, 13.50]   # 2024-12-31
-  - [-1.64, 5.75]   # 2025-03-31
-  - [-1.39, 11.44]   # 2025-06-30
-  - [-1.14, 11.63]   # 2025-09-30
-  - [-0.89, 10.38]   # 2025-12-31
-  - [-0.64, 8.44]   # 2026-03-31
-  - [-0.39, 6.58]   # 2026-06-30
-  - [-0.31, 4.78]   # 2026-07-31
-  - [-0.22, 4.87]   # 2026-08-31
-  - [-0.16, 4.44]   # 2026-09-22 spot (prior as-of, reprice.py)
-  - [-0.08, 3.06]   # 2026-10-22 spot (prior as-of, reprice.py)
+  x_min: -3.11
+  points:   # Yahoo month-end closes (quarter-ends + last 3 months); x = years before the 2026-12-22 as-of
+  - [-2.73, 5.15]   # 2024-03-28
+  - [-2.47, 1.95]   # 2024-06-28
+  - [-2.22, 7.95]   # 2024-09-30
+  - [-1.96, 13.50]   # 2024-12-31
+  - [-1.72, 5.75]   # 2025-03-31
+  - [-1.47, 11.44]   # 2025-06-30
+  - [-1.22, 11.63]   # 2025-09-30
+  - [-0.97, 10.38]   # 2025-12-31
+  - [-0.72, 8.44]   # 2026-03-31
+  - [-0.47, 6.58]   # 2026-06-30
+  - [-0.39, 4.78]   # 2026-07-31
+  - [-0.30, 4.87]   # 2026-08-31
+  - [-0.24, 4.44]   # 2026-09-22 spot (prior as-of, reprice.py)
+  - [-0.16, 3.06]   # 2026-10-22 spot (prior as-of, reprice.py)
+  - [-0.08, 2.04]   # 2026-11-22 spot (prior as-of, reprice.py)
 weighting_rationale:
 - label: Ultra Bear 15%
   body: Utilization never improves; unit economics fail; dilutive grind toward the distress floor.
@@ -835,7 +836,7 @@ appendix:
     body: Revenue grew +578% YoY in Q1'26 and FY26 is guided to ~$26M (~9x FY25); management now reports utilization, not
       fleet size.
   - label: De-rated price, fat right tail
-    body: Down ~80% YTD, the equity is a cheap option — roughly 85% of the expected value sits in the bull and ultra-bull,
+    body: Down ~78% YTD, the equity is a cheap option — roughly 85% of the expected value sits in the bull and ultra-bull,
       priced lightly versus spot.
   - label: A vertically-integrated stack
     body: Magna manufacturing, Nvidia compute, and the Diligent Robotics acquisition build a hardware-and-autonomy stack rivals
@@ -974,13 +975,17 @@ pocd:
   context_ref: 'The 7 Powers analysis (Power Origination)'
   deal: Open-market common — entry price weighed against the probability-weighted fair value, then position-sized.
 stamp:
-  footer_version: "009"
-  footer_timestamp: "2026-11-22_14-07"
+  footer_version: "010"
+  footer_timestamp: "2026-12-22_14-12"
   canonical_jsx: public/memo_pdf.jsx
-  pdf_version: "009"
-  pdf_timestamp: "2026-11-22_14-07"
+  pdf_version: "010"
+  pdf_timestamp: "2026-12-22_14-12"
 
   prior_versions:
+  - version: "009"
+    timestamp: "2026-11-22_14-07"
+    asOfDate: "2026-11-22"
+    spotPrice: 2.04
   - version: "008"
     timestamp: "2026-10-22_13-24"
     asOfDate: "2026-10-22"

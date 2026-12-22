@@ -27,12 +27,19 @@ REPO = Path(__file__).resolve().parent.parent
 PUBLIC = REPO / "public"
 OUT = REPO / "out"
 
-# Playwright in this environment ships Chromium 1194 at a fixed path.
+# The web containers ship a pre-provisioned Chromium under /opt/pw-browsers;
+# its build number changes over time (1194 -> 1243), so prefer the stable
+# `/opt/pw-browsers/chromium` symlink and fall back to the old fixed path.
 # Honoring PLAYWRIGHT_CHROMIUM_PATH lets you override per-environment.
-CHROMIUM_PATH = os.environ.get(
-    "PLAYWRIGHT_CHROMIUM_PATH",
-    "/opt/pw-browsers/chromium-1194/chrome-linux/chrome",
-)
+def _default_chromium() -> str:
+    for cand in ("/opt/pw-browsers/chromium",
+                 "/opt/pw-browsers/chromium-1194/chrome-linux/chrome"):
+        if os.path.exists(cand):
+            return cand
+    return "/opt/pw-browsers/chromium"
+
+
+CHROMIUM_PATH = os.environ.get("PLAYWRIGHT_CHROMIUM_PATH", _default_chromium())
 
 
 class _Handler(http.server.SimpleHTTPRequestHandler):
